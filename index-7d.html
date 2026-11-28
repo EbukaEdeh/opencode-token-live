@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0f14">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<title>Token Monitor</title><meta http-equiv="refresh" content="60">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--bg:#0b0f14;--card:#141b24;--line:rgba(255,255,255,.07);
+--tx:#e7eef7;--mu:#8b9bb0;--ac:#4ea1ff;--ok:#3ddc97;--warn:#ffb454}
+html,body{margin:0;background:var(--bg);color:var(--tx)}
+body{font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+padding:calc(14px + env(safe-area-inset-top)) 14px calc(24px + env(safe-area-inset-bottom))}
+.wrap{max-width:640px;margin:0 auto}
+h1{margin:0;font-size:19px;letter-spacing:.02em}
+.sub{color:var(--mu);font-size:12px;margin-top:3px}
+.tabs{display:flex;gap:8px;margin:14px 0 4px}
+.tab{flex:1;text-align:center;padding:9px 0;border-radius:9px;font-size:13px;
+background:var(--card);color:var(--mu);text-decoration:none;border:1px solid var(--line)}
+.tab.on{background:rgba(78,161,255,.16);color:var(--ac);border-color:rgba(78,161,255,.4)}
+h2{font-size:12px;letter-spacing:.12em;text-transform:uppercase;
+color:var(--mu);margin:22px 0 10px;font-weight:600}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px}
+.card.big{grid-column:1/-1;display:flex;align-items:baseline;justify-content:space-between}
+.k{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);display:block}
+.v{font-size:21px;font-weight:650;font-variant-numeric:tabular-nums;margin-top:4px;display:block}
+.card.big .v{font-size:34px;color:var(--ok)}
+.row{margin-bottom:14px}
+.rowtop{display:flex;justify-content:space-between;gap:10px;font-size:14px}
+.name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.val{font-variant-numeric:tabular-nums;color:var(--ac);flex:none}
+.track{height:7px;background:rgba(255,255,255,.06);border-radius:99px;margin:7px 0 5px;overflow:hidden}
+.track i{display:block;height:100%;background:linear-gradient(90deg,#2d6dd6,#4ea1ff);border-radius:99px}
+.meta{font-size:11.5px;color:var(--mu)}
+.chart{display:flex;align-items:flex-end;gap:5px;height:120px;
+background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 10px 6px}
+.col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;
+align-items:center;height:100%;gap:5px;min-width:0}
+.col .b{width:100%;background:linear-gradient(180deg,#4ea1ff,#2a5aa8);border-radius:4px 4px 2px 2px}
+.col .d{font-size:9px;color:var(--mu);font-variant-numeric:tabular-nums}
+ol.sess{list-style:none;margin:0;padding:0}
+ol.sess li{background:var(--card);border:1px solid var(--line);border-radius:12px;
+padding:11px 13px;margin-bottom:8px}
+.stitle{font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.smeta{font-size:11.5px;color:var(--mu);margin-top:3px}
+footer{color:var(--mu);font-size:11px;text-align:center;margin-top:24px;line-height:1.6}
+.live{color:var(--ok)}
+</style>
+</head><body><div class="wrap">
+<h1>Token Monitor</h1>
+<div class="sub">APL-CEDEH · last 7 days · updated 28 Nov 2026, 12:29</div>
+<div class="tabs"><a class="tab" href="index.html">All</a><a class="tab" href="index-30d.html">30d</a><a class="tab on" href="index-7d.html">7d</a></div>
+
+<div class="cards">
+  <div class="card big"><div><span class="k">Spend (USD)</span><span class="v">$0.99</span></div>
+    <div class="meta">3 sessions</div></div>
+  <div class="card"><span class="k">Tokens in</span><span class="v">1.1M</span></div>
+  <div class="card"><span class="k">Tokens out</span><span class="v">255.4k</span></div>
+  <div class="card"><span class="k">Reasoning</span><span class="v">316.3k</span></div>
+  <div class="card"><span class="k">Cache read</span><span class="v">127.9M</span></div>
+</div>
+
+<h2>By model</h2>
+<div class="row"><div class="rowtop"><span class="name">deepseek/deepseek-flash</span><span class="val">$0.73</span></div><div class="track"><i style="width:100.0%"></i></div><div class="meta">520.4k in · 222k out · 2 sessions</div></div><div class="row"><div class="rowtop"><span class="name">deepseek/deepseek-v4-pro</span><span class="val">$0.26</span></div><div class="track"><i style="width:35.0%"></i></div><div class="meta">354.9k in · 540 out · 1 sessions</div></div><div class="row"><div class="rowtop"><span class="name">opencode/deepseek-v4.1-flash-free</span><span class="val">$0.0000</span></div><div class="track"><i style="width:2.0%"></i></div><div class="meta">184k in · 32.8k out · 2 sessions</div></div>
+
+<h2>Last 14 days</h2>
+<div class="chart"><div class="col" title="2026-11-27 — $0.79"><span class="b" style="height:100.0%"></span><span class="d">27</span></div><div class="col" title="2026-11-28 — $0.19"><span class="b" style="height:24.6%"></span><span class="d">28</span></div></div>
+
+<h2>Top sessions</h2>
+<ol class="sess"><li><div class="stitle">Budokai Tenkaichi DP System Guide</div><div class="smeta">$0.79 · deepseek/deepseek-flash · 930.3k in / 164.7k out</div></li><li><div class="stitle">Cheapest small APK build</div><div class="smeta">$0.20 · deepseek/deepseek-flash · 67.1k in / 78.8k out</div></li><li><div class="stitle">Single-file browser bundle</div><div class="smeta">$0.0000 · opencode/deepseek-v4.1-flash-free · 61.8k in / 11.9k out</div></li></ol>
+
+<footer>
+
+opencode.db · read-only · no network calls
+</footer>
+</div><script>
+(function(){
+  var t = 0;
+  if (t && location.protocol.indexOf('http') === 0) {
+    setTimeout(function(){ location.reload(); }, t);
+  }
+})();
+</script></body></html>

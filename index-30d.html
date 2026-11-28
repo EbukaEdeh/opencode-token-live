@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0f14">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<title>Token Monitor</title><meta http-equiv="refresh" content="60">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--bg:#0b0f14;--card:#141b24;--line:rgba(255,255,255,.07);
+--tx:#e7eef7;--mu:#8b9bb0;--ac:#4ea1ff;--ok:#3ddc97;--warn:#ffb454}
+html,body{margin:0;background:var(--bg);color:var(--tx)}
+body{font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+padding:calc(14px + env(safe-area-inset-top)) 14px calc(24px + env(safe-area-inset-bottom))}
+.wrap{max-width:640px;margin:0 auto}
+h1{margin:0;font-size:19px;letter-spacing:.02em}
+.sub{color:var(--mu);font-size:12px;margin-top:3px}
+.tabs{display:flex;gap:8px;margin:14px 0 4px}
+.tab{flex:1;text-align:center;padding:9px 0;border-radius:9px;font-size:13px;
+background:var(--card);color:var(--mu);text-decoration:none;border:1px solid var(--line)}
+.tab.on{background:rgba(78,161,255,.16);color:var(--ac);border-color:rgba(78,161,255,.4)}
+h2{font-size:12px;letter-spacing:.12em;text-transform:uppercase;
+color:var(--mu);margin:22px 0 10px;font-weight:600}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px}
+.card.big{grid-column:1/-1;display:flex;align-items:baseline;justify-content:space-between}
+.k{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);display:block}
+.v{font-size:21px;font-weight:650;font-variant-numeric:tabular-nums;margin-top:4px;display:block}
+.card.big .v{font-size:34px;color:var(--ok)}
+.row{margin-bottom:14px}
+.rowtop{display:flex;justify-content:space-between;gap:10px;font-size:14px}
+.name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.val{font-variant-numeric:tabular-nums;color:var(--ac);flex:none}
+.track{height:7px;background:rgba(255,255,255,.06);border-radius:99px;margin:7px 0 5px;overflow:hidden}
+.track i{display:block;height:100%;background:linear-gradient(90deg,#2d6dd6,#4ea1ff);border-radius:99px}
+.meta{font-size:11.5px;color:var(--mu)}
+.chart{display:flex;align-items:flex-end;gap:5px;height:120px;
+background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 10px 6px}
+.col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;
+align-items:center;height:100%;gap:5px;min-width:0}
+.col .b{width:100%;background:linear-gradient(180deg,#4ea1ff,#2a5aa8);border-radius:4px 4px 2px 2px}
+.col .d{font-size:9px;color:var(--mu);font-variant-numeric:tabular-nums}
+ol.sess{list-style:none;margin:0;padding:0}
+ol.sess li{background:var(--card);border:1px solid var(--line);border-radius:12px;
+padding:11px 13px;margin-bottom:8px}
+.stitle{font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.smeta{font-size:11.5px;color:var(--mu);margin-top:3px}
+footer{color:var(--mu);font-size:11px;text-align:center;margin-top:24px;line-height:1.6}
+.live{color:var(--ok)}
+</style>
+</head><body><div class="wrap">
+<h1>Token Monitor</h1>
+<div class="sub">APL-CEDEH · last 30 days · updated 28 Nov 2026, 12:29</div>
+<div class="tabs"><a class="tab" href="index.html">All</a><a class="tab on" href="index-30d.html">30d</a><a class="tab" href="index-7d.html">7d</a></div>
+
+<div class="cards">
+  <div class="card big"><div><span class="k">Spend (USD)</span><span class="v">$12.01</span></div>
+    <div class="meta">75 sessions</div></div>
+  <div class="card"><span class="k">Tokens in</span><span class="v">10.2M</span></div>
+  <div class="card"><span class="k">Tokens out</span><span class="v">1.8M</span></div>
+  <div class="card"><span class="k">Reasoning</span><span class="v">2.7M</span></div>
+  <div class="card"><span class="k">Cache read</span><span class="v">442M</span></div>
+</div>
+
+<h2>By model</h2>
+<div class="row"><div class="rowtop"><span class="name">deepseek/deepseek-v4-pro</span><span class="val">$11.14</span></div><div class="track"><i style="width:100.0%"></i></div><div class="meta">3.8M in · 762.2k out · 60 sessions</div></div><div class="row"><div class="rowtop"><span class="name">deepseek/deepseek-flash</span><span class="val">$0.87</span></div><div class="track"><i style="width:7.8%"></i></div><div class="meta">1M in · 254.9k out · 6 sessions</div></div><div class="row"><div class="rowtop"><span class="name">opencode/deepseek-v4.1-flash-free</span><span class="val">$0.0000</span></div><div class="track"><i style="width:2.0%"></i></div><div class="meta">5.1M in · 725.5k out · 20 sessions</div></div><div class="row"><div class="rowtop"><span class="name">opencode/mimo-v2.6-flash-free</span><span class="val">$0.0000</span></div><div class="track"><i style="width:2.0%"></i></div><div class="meta">3.2k in · 305 out · 1 sessions</div></div><div class="row"><div class="rowtop"><span class="name">opencode/glm-5.3-flash-free</span><span class="val">$0.0000</span></div><div class="track"><i style="width:2.0%"></i></div><div class="meta">130.1k in · 2.7k out · 1 sessions</div></div><div class="row"><div class="rowtop"><span class="name">opencode/nemotron-3.5-lightning-free</span><span class="val">$0.0000</span></div><div class="track"><i style="width:2.0%"></i></div><div class="meta">8.2k in · 94 out · 1 sessions</div></div><div class="row"><div class="rowtop"><span class="name">opencode/nemotron-3.5-super-vl-free</span><span class="val">$0.0000</span></div><div class="track"><i style="width:2.0%"></i></div><div class="meta">8.4k in · 67 out · 1 sessions</div></div><div class="row"><div class="rowtop"><span class="name">opencode/flint-40b-free</span><span class="val">$0.0000</span></div><div class="track"><i style="width:2.0%"></i></div><div class="meta">7.9k in · 164 out · 1 sessions</div></div><div class="row"><div class="rowtop"><span class="name">opencode/pulse-alpha-free</span><span class="val">$0.0000</span></div><div class="track"><i style="width:2.0%"></i></div><div class="meta">44k in · 1.4k out · 1 sessions</div></div><div class="row"><div class="rowtop"><span class="name">opencode/crouton-alpha-free</span><span class="val">$0.0000</span></div><div class="track"><i style="width:2.0%"></i></div><div class="meta">123k in · 6.9k out · 2 sessions</div></div><div class="row"><div class="rowtop"><span class="name">opencode/big-pickle</span><span class="val">$0.0000</span></div><div class="track"><i style="width:2.0%"></i></div><div class="meta">7k in · 79 out · 1 sessions</div></div>
+
+<h2>Last 14 days</h2>
+<div class="chart"><div class="col" title="2026-11-04 — $0.0000"><span class="b" style="height:2.0%"></span><span class="d">04</span></div><div class="col" title="2026-11-05 — $0.0000"><span class="b" style="height:2.0%"></span><span class="d">05</span></div><div class="col" title="2026-11-06 — $4.27"><span class="b" style="height:95.7%"></span><span class="d">06</span></div><div class="col" title="2026-11-07 — $4.46"><span class="b" style="height:100.0%"></span><span class="d">07</span></div><div class="col" title="2026-11-08 — $1.19"><span class="b" style="height:26.6%"></span><span class="d">08</span></div><div class="col" title="2026-11-09 — $0.34"><span class="b" style="height:7.7%"></span><span class="d">09</span></div><div class="col" title="2026-11-11 — $0.17"><span class="b" style="height:3.7%"></span><span class="d">11</span></div><div class="col" title="2026-11-12 — $0.18"><span class="b" style="height:4.0%"></span><span class="d">12</span></div><div class="col" title="2026-11-13 — $0.08"><span class="b" style="height:2.0%"></span><span class="d">13</span></div><div class="col" title="2026-11-16 — $0.13"><span class="b" style="height:2.8%"></span><span class="d">16</span></div><div class="col" title="2026-11-17 — $0.18"><span class="b" style="height:4.0%"></span><span class="d">17</span></div><div class="col" title="2026-11-20 — $0.02"><span class="b" style="height:2.0%"></span><span class="d">20</span></div><div class="col" title="2026-11-27 — $0.79"><span class="b" style="height:17.8%"></span><span class="d">27</span></div><div class="col" title="2026-11-28 — $0.19"><span class="b" style="height:4.4%"></span><span class="d">28</span></div></div>
+
+<h2>Top sessions</h2>
+<ol class="sess"><li><div class="stitle">Budokai Tenkaichi DP System Guide</div><div class="smeta">$0.79 · deepseek/deepseek-flash · 930.3k in / 164.7k out</div></li><li><div class="stitle">Bug hunting setup</div><div class="smeta">$0.70 · deepseek/deepseek-v4-pro · 201.9k in / 29.2k out</div></li><li><div class="stitle">Sync laptop from Git</div><div class="smeta">$0.69 · deepseek/deepseek-v4-pro · 62.8k in / 44k out</div></li><li><div class="stitle">Cantina bug bounty finder plan</div><div class="smeta">$0.63 · deepseek/deepseek-v4-pro · 1.7M in / 307.7k out</div></li><li><div class="stitle">Phase 6 VAYRON integrated workflow</div><div class="smeta">$0.61 · deepseek/deepseek-v4-pro · 94.9k in / 44.6k out</div></li><li><div class="stitle">Phase 4 cheatcheck fixes</div><div class="smeta">$0.52 · deepseek/deepseek-v4-pro · 73.9k in / 23.3k out</div></li><li><div class="stitle">Phase 5 Mainnet fork calibration</div><div class="smeta">$0.49 · deepseek/deepseek-v4-pro · 90.9k in / 25.7k out</div></li><li><div class="stitle">Update 3</div><div class="smeta">$0.46 · deepseek/deepseek-v4-pro · 114.4k in / 35.8k out</div></li><li><div class="stitle">VAYRON Phase 6 audit closure</div><div class="smeta">$0.36 · deepseek/deepseek-v4-pro · 624.9k in / 27.3k out</div></li><li><div class="stitle">AI handover demo local PCs</div><div class="smeta">$0.34 · deepseek/deepseek-v4-pro · 67.5k in / 21.5k out</div></li><li><div class="stitle">.md converter</div><div class="smeta">$0.33 · deepseek/deepseek-v4-pro · 31.1k in / 35.6k out</div></li><li><div class="stitle">Phase 4</div><div class="smeta">$0.30 · deepseek/deepseek-v4-pro · 73.7k in / 30.1k out</div></li><li><div class="stitle">Sync conversation history handoff</div><div class="smeta">$0.30 · deepseek/deepseek-v4-pro · 70k in / 20.1k out</div></li><li><div class="stitle">Vayron AI language barrier plan</div><div class="smeta">$0.29 · deepseek/deepseek-v4-pro · 130.3k in / 36.9k out</div></li><li><div class="stitle">Phase 5</div><div class="smeta">$0.25 · deepseek/deepseek-v4-pro · 72.5k in / 28.1k out</div></li></ol>
+
+<footer>
+
+opencode.db · read-only · no network calls
+</footer>
+</div><script>
+(function(){
+  var t = 0;
+  if (t && location.protocol.indexOf('http') === 0) {
+    setTimeout(function(){ location.reload(); }, t);
+  }
+})();
+</script></body></html>
