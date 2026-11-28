@@ -50,31 +50,50 @@ ol.sess li{background:var(--card);border:1px solid var(--line);border-radius:12p
 padding:11px 13px;margin-bottom:8px}
 .stitle{font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .smeta{font-size:11.5px;color:var(--mu);margin-top:3px}
+.badge{display:inline-block;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;
+color:#0b0f14;background:#5fe0ff;border-radius:4px;padding:1px 5px;margin-right:5px;
+vertical-align:1px}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 13px}
+.mname{font-size:13px;font-weight:650;display:flex;justify-content:space-between;align-items:baseline}
+.mpct{font-size:10.5px;color:var(--mu);font-weight:500}
+.mcost{font-size:19px;font-variant-numeric:tabular-nums;color:var(--ac);margin-top:3px}
+.mmeta{font-size:11px;color:var(--mu)}
+.mtrack{height:5px;background:rgba(255,255,255,.06);border-radius:99px;margin-top:8px;overflow:hidden}
+.mtrack i{display:block;height:100%;background:linear-gradient(90deg,#2d6dd6,#5fe0ff);border-radius:99px}
+.chips{display:flex;gap:8px;margin:0 0 10px;flex-wrap:wrap}
+.chip{font:600 12px system-ui,sans-serif;padding:7px 13px;border-radius:99px;cursor:pointer;
+background:var(--card);color:var(--mu);border:1px solid var(--line)}
+.chip.on{background:rgba(95,224,255,.14);color:#5fe0ff;border-color:rgba(95,224,255,.4)}
 footer{color:var(--mu);font-size:11px;text-align:center;margin-top:24px;line-height:1.6}
 .live{color:var(--ok)}
 </style>
 </head><body><div class="wrap">
 <h1>Token Monitor</h1>
-<div class="sub">APL-CEDEH · last 7 days · updated 28 Nov 2026, 12:40</div>
+<div class="sub">HP · last 7 days · 1 machine · updated 28 Nov 2026, 12:49</div>
 <div class="tabs"><a class="tab" href="index.html">All</a><a class="tab" href="index-30d.html">30d</a><a class="tab on" href="index-7d.html">7d</a></div>
 
 <div class="cards">
-  <div class="card big"><div><span class="k">Spend (USD)</span><span class="v">$1.00</span></div>
+  <div class="card big"><div><span class="k">Spend (USD)</span><span class="v">$1.03</span></div>
     <div class="meta">3 sessions</div></div>
   <div class="card"><span class="k">Tokens in</span><span class="v">1.1M</span></div>
-  <div class="card"><span class="k">Tokens out</span><span class="v">259.2k</span></div>
-  <div class="card"><span class="k">Reasoning</span><span class="v">318.5k</span></div>
-  <div class="card"><span class="k">Cache read</span><span class="v">130.1M</span></div>
+  <div class="card"><span class="k">Tokens out</span><span class="v">269.9k</span></div>
+  <div class="card"><span class="k">Reasoning</span><span class="v">323.3k</span></div>
+  <div class="card"><span class="k">Cache read</span><span class="v">137.3M</span></div>
 </div>
 
+<h2>Machines</h2>
+<div class="mgrid"><div class="mcard" data-machine="aplcedeh"><div class="mname">HP<span class="mpct">100%</span></div><div class="mcost">$1.03</div><div class="mmeta">3 sessions · last 28 Nov</div><div class="mtrack"><i style="width:100.0%"></i></div></div></div>
+
 <h2>By model</h2>
-<div class="row"><div class="rowtop"><span class="name">deepseek/deepseek-flash</span><span class="val">$0.74</span></div><div class="track"><i style="width:100.0%"></i></div><div class="meta">522.3k in · 225.8k out · 2 sessions</div></div><div class="row"><div class="rowtop"><span class="name">deepseek/deepseek-v4-pro</span><span class="val">$0.26</span></div><div class="track"><i style="width:34.5%"></i></div><div class="meta">354.9k in · 540 out · 1 sessions</div></div><div class="row"><div class="rowtop"><span class="name">opencode/deepseek-v4.1-flash-free</span><span class="val">$0.0000</span></div><div class="track"><i style="width:2.0%"></i></div><div class="meta">184k in · 32.8k out · 2 sessions</div></div>
+<div class="row"><div class="rowtop"><span class="name">deepseek/deepseek-flash</span><span class="val">$0.78</span></div><div class="track"><i style="width:100.0%"></i></div><div class="meta">535.9k in · 236.5k out · 2 sessions</div></div><div class="row"><div class="rowtop"><span class="name">deepseek/deepseek-v4-pro</span><span class="val">$0.26</span></div><div class="track"><i style="width:33.0%"></i></div><div class="meta">354.9k in · 540 out · 1 sessions</div></div><div class="row"><div class="rowtop"><span class="name">opencode/deepseek-v4.1-flash-free</span><span class="val">$0.0000</span></div><div class="track"><i style="width:2.0%"></i></div><div class="meta">184k in · 32.8k out · 2 sessions</div></div>
 
 <h2>Last 14 days</h2>
-<div class="chart"><div class="col" title="2026-11-27 — $0.79"><span class="b" style="height:100.0%"></span><span class="d">27</span></div><div class="col" title="2026-11-28 — $0.21"><span class="b" style="height:25.9%"></span><span class="d">28</span></div></div>
+<div class="chart"><div class="col" title="2026-11-27 — $0.79"><span class="b" style="height:100.0%"></span><span class="d">27</span></div><div class="col" title="2026-11-28 — $0.24"><span class="b" style="height:30.0%"></span><span class="d">28</span></div></div>
 
 <h2>Top sessions</h2>
-<ol class="sess"><li><div class="stitle">Budokai Tenkaichi DP System Guide</div><div class="smeta">$0.79 · deepseek/deepseek-flash · 930.3k in / 164.7k out</div></li><li><div class="stitle">Cheapest small APK build</div><div class="smeta">$0.21 · deepseek/deepseek-flash · 69k in / 82.6k out</div></li><li><div class="stitle">Single-file browser bundle</div><div class="smeta">$0.0000 · opencode/deepseek-v4.1-flash-free · 61.8k in / 11.9k out</div></li></ol>
+<div class="chips"><button class="chip on" data-filter="all">All</button><button class="chip" data-filter="aplcedeh">HP</button></div>
+<ol class="sess"><li data-machine="aplcedeh"><div class="stitle">Budokai Tenkaichi DP System Guide</div><div class="smeta"><b class="badge">HP</b> $0.79 · deepseek/deepseek-flash · 930.3k in / 164.7k out</div></li><li data-machine="aplcedeh"><div class="stitle">Cheapest small APK build</div><div class="smeta"><b class="badge">HP</b> $0.24 · deepseek/deepseek-flash · 82.6k in / 93.3k out</div></li><li data-machine="aplcedeh"><div class="stitle">Single-file browser bundle</div><div class="smeta"><b class="badge">HP</b> $0.0000 · opencode/deepseek-v4.1-flash-free · 61.8k in / 11.9k out</div></li></ol>
 
 <footer>
 
@@ -86,5 +105,16 @@ opencode.db · read-only · no network calls
   if (t && location.protocol.indexOf('http') === 0) {
     setTimeout(function(){ location.reload(); }, t);
   }
+  var chips = document.querySelectorAll('.chip');
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () {
+      chips.forEach(function (x) { x.classList.remove('on'); });
+      c.classList.add('on');
+      var f = c.getAttribute('data-filter');
+      document.querySelectorAll('ol.sess li').forEach(function (li) {
+        li.style.display = (f === 'all' || li.getAttribute('data-machine') === f) ? '' : 'none';
+      });
+    });
+  });
 })();
 </script></body></html>
